@@ -24,7 +24,7 @@ services:
   # потерять его не страшно, всё восстановится из Postgres. maxmemory + allkeys-lru: при нехватке памяти
   # Redis сам выбрасывает давно не используемые записи.
   redis:
-    image: redis:8.10-alpine
+    image: redis:8.12-alpine
     command: ["redis-server", "--save", "", "--appendonly", "no", "--maxmemory", "64mb", "--maxmemory-policy", "allkeys-lru"]
     restart: unless-stopped
     ports:
