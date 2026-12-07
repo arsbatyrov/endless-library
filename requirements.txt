@@ -1,12 +1,12 @@
 # Рабочие зависимости приложения (попадают в Docker-образ API).
 # Прямые зависимости закреплены, чтобы сборка образа была воспроизводимой.
-fastapi==0.142.2
-uvicorn==0.54.0
-sqlalchemy==2.1.2
-alembic==1.20.0
-psycopg[binary]==3.3.6
+fastapi==0.165.1
+uvicorn==0.55.0
+sqlalchemy==2.1.9
+alembic==1.20.1
+psycopg[binary]==3.3.9
 python-dotenv==1.2.4
-redis==8.1.0
+redis==8.2.0
 prometheus-client==0.26.0
 argon2-cffi==25.1.0
 PyJWT==2.15.1
